@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="" bgcolor="pink">
+        <tr>
+            <th> bgcolor="blue"></th>
+            <th> colspan="2">first name</th>
+             <th>lastname</th>
+              <th> rowspan="3">age </th>
+
+
+        </tr>
+        <tr>
+            <td>vishal</td>
+            <td>kanade</td>
+            <td>20</td>
+
+        </tr>
+    </table>
+</body>
+</html>
